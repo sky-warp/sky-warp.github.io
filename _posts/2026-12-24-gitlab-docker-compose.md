@@ -6,8 +6,6 @@ translation_key: gitlab-docker-compose
 
 ## Что лежит в docker-compose.yml
 
-Вот мой файл после обновления до GitLab Community Edition 19.7.0. В нём один сервис и три именованных тома.
-
 ```yaml
 services:
   web:

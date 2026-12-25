@@ -7,8 +7,6 @@ translation_key: gitlab-docker-compose
 
 ## What’s in docker-compose.yml
 
-Here’s my Compose file after upgrading to GitLab Community Edition 19.7.0. It defines one service and three named volumes.
-
 ```yaml
 services:
   web:
